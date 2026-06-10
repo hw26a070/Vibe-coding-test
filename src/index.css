@@ -1,0 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cinzel", Georgia, Cambria, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --color-gold-muted: #8a8a92;
+  --color-gold-accent: #d4af37;
+  --color-obsidian-deep: #0c0d10;
+  --color-obsidian-panel: #15171c;
+  --color-obsidian-board: #1c1f26;
+  --color-obsidian-border: #2d2d35;
+}
